@@ -1,1 +1,1 @@
-# CafeBiblio-Modern-Caf-Ordering-Platform
+# CafeBiblio-Modern-Cafe-Ordering-Platform
