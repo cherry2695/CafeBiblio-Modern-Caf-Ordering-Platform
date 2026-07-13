@@ -1,0 +1,27 @@
+/* ============================================================
+   base.css — CSS Custom Properties, Reset & Typography
+   Cafe Biblio
+   ============================================================ */
+
+:root {
+  --cream: #fdf9f3;
+  --espresso: #2c1a0e;
+  --mocha: #8b5e3c;
+  --light-coffee: #eed7c8;
+  --gold: #c8953e;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Jost', system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--espresso);
+  scroll-behavior: smooth;
+}

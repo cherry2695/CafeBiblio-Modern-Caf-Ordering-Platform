@@ -1,0 +1,66 @@
+/* ============================================================
+   contact.css — Contact Page Specific Styles
+   Cafe Biblio
+   ============================================================ */
+
+/* Full cb-input definition for contact page */
+.cb-input {
+  transition: border-color 0.25s, box-shadow 0.25s;
+  background: #fdf9f3;
+  border: 1.5px solid #e5c98d;
+  color: var(--espresso);
+  border-radius: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  width: 100%;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.95rem;
+}
+.cb-input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200, 149, 62, 0.15);
+}
+.cb-input.is-invalid {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+.cb-input.is-valid {
+  border-color: #22c55e;
+}
+
+/* Leaflet Map */
+#map {
+  height: 380px;
+  border-radius: 1rem;
+  z-index: 1;
+}
+.leaflet-container {
+  font-family: 'Jost', sans-serif;
+}
+
+/* Contact page toast notification */
+#toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  z-index: 9999;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  background: var(--espresso);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  opacity: 0;
+  border-left: 4px solid var(--gold);
+  pointer-events: none;
+  text-align: center;
+  min-width: 280px;
+}
+#toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+#toast.error {
+  border-left-color: #ef4444;
+}

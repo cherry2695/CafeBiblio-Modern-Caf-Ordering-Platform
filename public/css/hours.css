@@ -1,0 +1,33 @@
+/* ============================================================
+   hours.css — Cafe Hours Page Specific Styles
+   Cafe Biblio
+   ============================================================ */
+
+/* Hours table rows */
+.day-row {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.day-row:hover {
+  background: #f8f0e0;
+  transform: translateX(4px);
+}
+.day-row.today {
+  background: linear-gradient(90deg, rgba(200, 149, 62, 0.08), transparent);
+  border-left: 3px solid var(--gold);
+}
+
+/* Live status indicator dot */
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+.status-open {
+  background: #22c55e;
+  animation: pulse2 2s ease-in-out infinite;
+}
+.status-closed {
+  background: #ef4444;
+}

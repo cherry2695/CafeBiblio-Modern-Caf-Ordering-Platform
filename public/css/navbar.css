@@ -1,0 +1,45 @@
+/* ============================================================
+   navbar.css — Navigation & Mobile Menu
+   Cafe Biblio
+   ============================================================ */
+
+/* Fixed Navbar */
+#nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.25rem 0;
+  transition: background 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Scrolled state — used on index.html (transparent → solid) */
+#nav.scrolled {
+  background: rgba(28, 16, 8, 0.96);
+  backdrop-filter: blur(12px);
+  padding: 0.75rem 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Inner pages always have solid background */
+#nav.nav-solid {
+  background: rgba(28, 16, 8, 0.92);
+  backdrop-filter: blur(12px);
+}
+
+#nav.nav-solid.scrolled {
+  padding: 0.75rem 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile menu */
+#mobileMenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+#mobileMenu.open {
+  max-height: 400px;
+}

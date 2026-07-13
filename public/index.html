@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cafe Biblio – Where the aroma of freshly brewed coffee meets the joy of reading. India's premier specialty coffee experience." />
+  <title>Cafe Biblio — Blend of Beans &amp; Books</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/Cafe Icon.jpg" type="image/jpeg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6.6.0 (includes fa-x-twitter) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body class="bg-cream-50">
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <img src="images/Cafe Icon.jpg" alt="Cafe Biblio" class="w-16 h-16 rounded-full object-cover ring-2 ring-gold-400 animate-pulse" />
+  <p class="text-white/60 mt-4 text-sm tracking-widest uppercase font-sans">Brewing your experience…</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="nav">
+  <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-3 group">
+      <img src="images/Cafe Icon.jpg" alt="Cafe Biblio" class="w-10 h-10 rounded-full object-cover ring-2 ring-gold-400/50" />
+      <span class="font-serif text-white text-xl tracking-wide">Cafe <strong class="text-gold-400">Biblio</strong></span>
+    </a>
+
+    <!-- Desktop nav -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#about" class="text-white/80 hover:text-gold-400 text-sm tracking-wide uppercase transition-colors">About</a>
+      <a href="#menu" class="text-white/80 hover:text-gold-400 text-sm tracking-wide uppercase transition-colors">Menu</a>
+      <a href="cafehours.html" class="text-white/80 hover:text-gold-400 text-sm tracking-wide uppercase transition-colors">Hours</a>
+      <a href="#testimonials" class="text-white/80 hover:text-gold-400 text-sm tracking-wide uppercase transition-colors">Reviews</a>
+      <a href="contact.html" class="bg-gold-500 hover:bg-gold-400 text-espresso-900 text-sm font-semibold px-5 py-2.5 rounded-full transition-all hover:shadow-lg hover:shadow-gold-500/30 tracking-wide">
+        Contact Us
+      </a>
+    </div>
+
+    <!-- Mobile hamburger -->
+    <button id="menuToggle" class="md:hidden text-white p-2" aria-label="Toggle menu">
+      <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="md:hidden bg-espresso-900/95 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-4">
+      <a href="#about" class="text-white/80 hover:text-gold-400 text-sm uppercase tracking-wide py-2 border-b border-white/10">About</a>
+      <a href="#menu" class="text-white/80 hover:text-gold-400 text-sm uppercase tracking-wide py-2 border-b border-white/10">Menu</a>
+      <a href="cafehours.html" class="text-white/80 hover:text-gold-400 text-sm uppercase tracking-wide py-2 border-b border-white/10">Hours</a>
+      <a href="#testimonials" class="text-white/80 hover:text-gold-400 text-sm uppercase tracking-wide py-2 border-b border-white/10">Reviews</a>
+      <a href="contact.html" class="bg-gold-500 text-espresso-900 text-sm font-semibold px-5 py-2.5 rounded-full text-center mt-2">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+  <div class="absolute inset-0 hero-bg" style="background-image:url('images/Header.jpg'); background-size:cover; background-position:center;"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-espresso-900/90 via-espresso-900/60 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-espresso-900/50 to-transparent"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-16 w-full">
+    <div class="max-w-2xl">
+      <span class="inline-flex items-center gap-2 bg-gold-500/20 border border-gold-500/40 text-gold-400 text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-6 reveal">
+        <span class="w-1.5 h-1.5 bg-gold-400 rounded-full"></span>
+        Est. 2020 · Hyderabad, India
+      </span>
+
+      <h1 class="font-serif text-white leading-tight reveal" style="font-size: clamp(3rem, 6vw, 5rem); animation-delay: 0.15s;">
+        Where Beans<br>
+        <em class="text-gold-400 not-italic">meet</em> Books
+      </h1>
+
+      <p class="text-white/70 mt-6 text-lg leading-relaxed max-w-lg reveal" style="animation-delay: 0.3s;">
+        India's premier specialty coffee experience — sourced from the finest Indian coffee farms, savoured in a library-inspired sanctuary.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-8 reveal" style="animation-delay: 0.45s;">
+        <a href="#menu" class="bg-gold-500 hover:bg-gold-400 text-espresso-900 font-semibold px-8 py-3.5 rounded-full transition-all hover:shadow-xl hover:shadow-gold-500/30 text-sm tracking-wide">
+          Explore Menu
+        </a>
+        <a href="contact.html" class="border border-white/40 hover:border-gold-400 text-white hover:text-gold-400 font-medium px-8 py-3.5 rounded-full transition-all text-sm tracking-wide">
+          Visit Us →
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="flex flex-wrap gap-8 mt-14 reveal" style="animation-delay: 0.6s;">
+        <div>
+          <p class="font-serif text-white text-4xl font-bold">5+</p>
+          <p class="text-white/50 text-xs uppercase tracking-widest mt-1">Cities</p>
+        </div>
+        <div class="w-px bg-white/20 self-stretch"></div>
+        <div>
+          <p class="font-serif text-white text-4xl font-bold">50K+</p>
+          <p class="text-white/50 text-xs uppercase tracking-widest mt-1">Cups Served</p>
+        </div>
+        <div class="w-px bg-white/20 self-stretch"></div>
+        <div>
+          <p class="font-serif text-white text-4xl font-bold">4.8★</p>
+          <p class="text-white/50 text-xs uppercase tracking-widest mt-1">Average Rating</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/50 flex flex-col items-center gap-2 text-xs tracking-widest uppercase">
+    <span>Scroll</span>
+    <svg class="w-4 h-4 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ===== GALLERY STRIP ===== -->
+<div class="bg-espresso-900 py-3 overflow-hidden">
+  <div class="gallery-track">
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-mug-hot"></i> Specialty Coffee</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ Single Origin Beans</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-book"></i> Library Atmosphere</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ 5 Cities Across India</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-award"></i> Best Specialty Cafe 2024</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ 500+ Books to Browse</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-share"></i> Book Exchange Program</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ Fresh Brews Daily</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-mug-hot"></i> Specialty Coffee</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ Single Origin Beans</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-book"></i> Library Atmosphere</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ 5 Cities Across India</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-award"></i> Best Specialty Cafe 2024</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ 500+ Books to Browse</span>
+    <span class="text-gold-400/60 text-xs uppercase tracking-widest mx-4 whitespace-nowrap"><i class="fas fa-share"></i> Book Exchange Program</span>
+    <span class="text-white/30 text-xs uppercase tracking-widest mx-4 whitespace-nowrap">✦ Fresh Brews Daily</span>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-24 bg-cream-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Images -->
+      <div class="relative reveal-left">
+        <div class="relative z-10 rounded-2xl overflow-hidden aspect-[4/5] shadow-2xl">
+          <img src="images/About.jpg" alt="Cafe interior" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute -bottom-6 -right-6 w-52 h-52 rounded-xl overflow-hidden shadow-xl border-4 border-white z-20">
+          <img src="images/About-secondary.jpg" alt="Coffee close-up" class="w-full h-full object-cover" />
+        </div>
+        <!-- Decorative element -->
+        <div class="absolute -top-4 -left-4 w-24 h-24 bg-gold-400/10 rounded-full border border-gold-400/20 z-0"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="reveal-right">
+        <span class="text-gold-500 text-xs uppercase tracking-widest font-medium">Our Story</span>
+        <span class="divider mt-3 mb-6"></span>
+        <h2 class="font-serif text-4xl md:text-5xl text-espresso-900 leading-tight mb-6">
+          A Sanctuary for<br><em class="text-mocha-500">Coffee &amp; Curiosity</em>
+        </h2>
+        <p class="text-espresso-800/70 leading-relaxed mb-4 text-lg">
+          Founded in <strong class="text-espresso-900">2020 by Chanikya</strong>, Cafe Biblio was born from a singular vision — to elevate India's coffee culture while nurturing the timeless love of reading.
+        </p>
+        <p class="text-espresso-800/70 leading-relaxed mb-8">
+          We pioneered the third-wave coffee movement in urban India, bringing specialty coffee to Hyderabad, Delhi, Mumbai, Bangalore, and Chennai. Surrounded by bookshelves and gentle conversation, Cafe Biblio is more than a cafe — it's a <em>state of mind</em>.
+        </p>
+
+        <!-- Feature grid -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-2xl">🌱</span>
+            <div>
+              <p class="font-semibold text-espresso-900 text-sm">Single-Origin</p>
+              <p class="text-xs text-espresso-800/60 mt-0.5">Sourced from Indian farms</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-2xl text-gold-400"><i class="fas fa-book-open"></i></span>
+            <div>
+              <p class="font-semibold text-espresso-900 text-sm">Library Vibes</p>
+              <p class="text-xs text-espresso-800/60 mt-0.5">500+ books to browse</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-2xl text-gold-400"><i class="fas fa-location-dot"></i></span>
+            <div>
+              <p class="font-semibold text-espresso-900 text-sm">5 City Presence</p>
+              <p class="text-xs text-espresso-800/60 mt-0.5">Across India's metro hubs</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white rounded-xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-2xl">🏆</span>
+            <div>
+              <p class="font-semibold text-espresso-900 text-sm">Award Winning</p>
+              <p class="text-xs text-espresso-800/60 mt-0.5">Best Specialty Cafe 2024</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHOTO GALLERY ===== -->
+<section class="py-4 overflow-hidden bg-cream-100">
+  <div class="gallery-track" style="gap: 0.75rem;">
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=75" class="w-full h-full object-cover" alt="Coffee" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=75" class="w-full h-full object-cover" alt="Coffee art" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=400&q=75" class="w-full h-full object-cover" alt="Cozy cafe" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=400&q=75" class="w-full h-full object-cover" alt="Food" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=400&q=75" class="w-full h-full object-cover" alt="Books" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?w=400&q=75" class="w-full h-full object-cover" alt="Espresso" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="images/Sandwich.jpg" class="w-full h-full object-cover" alt="Sandwich" /></div>
+    <!-- Duplicate for seamless loop -->
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+    <div class="w-64 h-48 rounded-xl overflow-hidden flex-shrink-0"><img src="https://images.unsplash.com/photo-1504627298434-2f8180e8fcf5?w=400&q=75" class="w-full h-full object-cover" alt="" /></div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <!-- Header -->
+    <div class="text-center mb-14 reveal">
+      <span class="text-gold-500 text-xs uppercase tracking-widest font-medium">What We Serve</span>
+      <span class="divider mx-auto mt-3 mb-5"></span>
+      <h2 class="font-serif text-4xl md:text-5xl text-espresso-900">Our <em>Menu</em></h2>
+      <p class="text-espresso-800/60 mt-3 text-lg">Handcrafted with love, sourced with purpose</p>
+    </div>
+
+    <!-- Tab buttons -->
+    <div class="flex justify-center gap-2 mb-10 reveal">
+      <button onclick="switchTab('coffee')" id="tab-coffee" class="tab-btn active text-espresso-900 text-sm font-medium px-6 py-2.5 rounded-full transition-all">
+        Coffee
+      </button>
+      <button onclick="switchTab('food')" id="tab-food" class="tab-btn text-espresso-800/60 text-sm font-medium px-6 py-2.5 rounded-full transition-all">
+        Food
+      </button>
+      <button onclick="switchTab('snacks')" id="tab-snacks" class="tab-btn text-espresso-800/60 text-sm font-medium px-6 py-2.5 rounded-full transition-all">
+        Cookies &amp; Snacks
+      </button>
+    </div>
+
+    <!-- Coffee Tab -->
+    <div id="panel-coffee" class="tab-panel">
+      <div class="grid md:grid-cols-3 gap-7">
+
+        <!-- Espresso -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Espresso.jpg" alt="Espresso" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-gold-500 text-espresso-900 text-xs font-semibold px-3 py-1 rounded-full">Popular</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Espresso</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">Bold, rich single shot from single-origin Indian beans. Pure coffee essence.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹50</span>
+              <span class="text-xs bg-orange-50 text-orange-600 px-3 py-1 rounded-full border border-orange-100"><i class="fas fa-fire text-orange-500"></i> Hot</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cappuccino -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Cappuccino.jpg" alt="Cappuccino" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Cappuccino</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">Velvety steamed milk layered over a rich espresso base with perfect foam art.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹50</span>
+              <span class="text-xs bg-orange-50 text-orange-600 px-3 py-1 rounded-full border border-orange-100"><i class="fas fa-fire text-orange-500"></i> Hot</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hot Chocolate -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Hot-Chocolate.jpg" alt="Hot Chocolate" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full">New</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Hot Chocolate</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">Creamy Belgian cocoa blend, topped with whipped cream and a dusting of cocoa.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹70</span>
+              <span class="text-xs bg-orange-50 text-orange-600 px-3 py-1 rounded-full border border-orange-100"><i class="fas fa-fire text-orange-500"></i> Hot</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cold Brew -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Cold-Brew.jpg" alt="Cold Brew" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-blue-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Cold</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Cold Brew</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">Slow-steeped 18-hour cold brew — smooth, bold, and naturally sweet with zero bitterness.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹80</span>
+              <span class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full border border-blue-100"><i class="fas fa-snowflake text-blue-500"></i> Iced</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flat White -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/flat-white.jpg" alt="Flat White" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Flat White</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">Ristretto espresso with silky micro-foam — stronger than a latte, creamier than a macchiato.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹65</span>
+              <span class="text-xs bg-orange-50 text-orange-600 px-3 py-1 rounded-full border border-orange-100"><i class="fas fa-fire text-orange-500"></i> Hot</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Affogato -->
+        <article class="menu-card bg-gradient-to-br from-lightCoffee-50 via-cream-100 to-amber-50 rounded-2xl overflow-hidden border border-lightCoffee-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/affogato.jpg" alt="Affogato" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-purple-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Signature</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Affogato</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">A shot of hot espresso poured over a scoop of vanilla bean gelato. Indulgent and irresistible.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-espresso-900 font-bold">₹90</span>
+              <span class="text-xs bg-purple-50 text-purple-600 px-3 py-1 rounded-full border border-purple-100">Dessert</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Food Tab -->
+    <div id="panel-food" class="tab-panel hidden">
+      <div class="grid md:grid-cols-3 gap-7">
+
+        <!-- Vegan Wrap -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Vegan Wrap.jpg" alt="Vegan Wrap" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-green-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Veg</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Vegan Wrap</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Fresh seasonal vegetables, hummus, and house greens in a toasted whole-wheat wrap.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹65</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Grilled Chicken Sandwich -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Chicken.jpg" alt="Grilled Chicken" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-gold-500 text-espresso-900 text-xs font-semibold px-3 py-1 rounded-full">Chef's Pick</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Grilled Chicken Sandwich</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Juicy grilled chicken breast with lettuce, tomato, and our signature herb aioli.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹80</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Smoked Salmon Sandwich -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/salmon.jpg" alt="Smoked Salmon" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-purple-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Premium</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Smoked Salmonh</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Premium cold-smoked salmon on sourdough with cream cheese and capers.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹105</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Avocado Toast -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/toast.jpg" alt="Avocado Toast" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-green-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Veg</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Avocado Toast</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Smashed avocado on toasted sourdough with cherry tomatoes, feta crumbles, and a drizzle of chilli oil.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹75</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cheese Omelette Wrap -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/omlet.jpg" alt="Cheese Omelette Wrap" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-yellow-500 text-espresso-900 text-xs font-semibold px-3 py-1 rounded-full">Breakfast</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Cheese Omelette Wrap</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Fluffy eggs, cheddar cheese, and caramelised onions folded inside a warm toasted tortilla.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹70</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mushroom Bruschetta -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/mushroom.jpg" alt="Mushroom Bruschetta" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-green-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Veg</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Mushroom Bruschetta</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Sautéed garlic mushrooms on crispy sourdough toast, finished with fresh thyme and parmesan.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹85</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Snacks Tab -->
+    <div id="panel-snacks" class="tab-panel hidden">
+      <div class="text-center mb-8">
+        <span class="text-gold-500 text-xs uppercase tracking-widest font-medium">Cookies &amp; Snacks</span>
+        <p class="text-espresso-800/70 mt-3 max-w-2xl mx-auto text-sm md:text-base">A refined selection of sweet and savoury bites, designed to pair beautifully with coffee and quiet moments.</p>
+      </div>
+
+      <div class="grid gap-7 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Choco Chip Cookies -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/Cookieschoco.jpg" alt="Choco Chip Cookies" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+            <span class="absolute top-3 left-3 bg-gold-500 text-espresso-900 text-xs font-semibold px-3 py-1 rounded-full">Best Seller</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Choco Chip Cookies</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Classic butter cookies studded with dark Belgian chocolate chips. Pack of 5.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹25</span>
+              <span class="text-xs text-espresso-800/50">×5</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Peanut Butter Cookies -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/peanut.jpg" alt="Peanut Butter Cookies" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Peanut Butter Cookies</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Soft-baked peanut butter rounds with a golden crisp edge. Pack of 5.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹30</span>
+              <span class="text-xs text-espresso-800/50">×5</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Almond Cookie -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/almond.jpg" alt="Almond Cookie" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Almond Cookie</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Crunchy almond cookies finished with a light dusting of powdered sugar. Pack of 5.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹35</span>
+              <span class="text-xs text-espresso-800/50">×5</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Assorted Combo -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-gold-200 shadow-2xl">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/combo.jpg" alt="Assorted Combo" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso-950/60 via-transparent to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-gold-500 text-espresso-900 text-xs font-bold px-3 py-1 rounded-full">Best Value</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Assorted Combo</h3>
+            <p class="text-espresso-800/70 text-sm mt-2 leading-relaxed">A chef-selected assortment of seven handcrafted cookies in an elegant gift box.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹40</span>
+              <span class="text-xs text-espresso-800/50">×7</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dark Chocolate Brownie -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/brownie.jpg" alt="Dark Chocolate Brownie" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+            <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-semibold px-3 py-1 rounded-full">New</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Dark Chocolate Brownie</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Fudgy, dense brownies made with 70% dark chocolate. Rich, decadent, and utterly addictive.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹45</span>
+              <span class="text-xs text-espresso-800/50">×1</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cinnamon Biscotti -->
+        <article class="menu-card bg-cream-50 rounded-2xl overflow-hidden border border-cream-200 shadow-sm">
+          <div class="relative overflow-hidden h-52">
+            <img src="images/CinnamonBiscotti.jpg" alt="Cinnamon Biscotti" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <h3 class="font-serif text-xl text-espresso-900">Cinnamon Biscotti</h3>
+            <p class="text-espresso-800/60 text-sm mt-2 leading-relaxed">Twice-baked Italian biscotti with warm cinnamon and toasted almonds — perfect with espresso.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-serif text-2xl text-mocha-500 font-bold">₹20</span>
+              <span class="text-xs text-espresso-800/50">×2</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="relative py-28 overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="images/placeholder.jpg" alt="Coffee beans" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-espresso-900/80"></div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-6 text-center">
+    <div class="max-w-2xl mx-auto reveal">
+      <span class="inline-flex items-center gap-2 bg-gold-500/20 border border-gold-500/40 text-gold-400 text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
+        Limited Time Offer
+      </span>
+      <h2 class="font-serif text-white text-4xl md:text-5xl leading-tight mb-5">
+        Bring a Book,<br><em class="text-gold-400">Get a Brew on Us</em>
+      </h2>
+      <p class="text-white/70 text-lg mb-8 leading-relaxed">
+        Every Tuesday &amp; Wednesday — donate a book to our library and enjoy a complimentary espresso. Because reading fuels the soul.
+      </p>
+      <a href="contact.html" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-espresso-900 font-semibold px-8 py-3.5 rounded-full transition-all hover:shadow-xl hover:shadow-gold-500/30 text-sm tracking-wide">
+        Learn More
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="py-24 bg-cream-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="text-gold-500 text-xs uppercase tracking-widest font-medium">Guest Reviews</span>
+      <span class="divider mx-auto mt-3 mb-5"></span>
+      <h2 class="font-serif text-4xl md:text-5xl text-espresso-900">What Our <em>Guests Say</em></h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="review-card bg-white rounded-2xl p-7 border border-cream-200 shadow-sm reveal">
+        <div class="flex gap-1 text-gold-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <blockquote class="font-serif text-espresso-900 text-lg leading-relaxed italic mb-6">
+          "The best espresso I've had in Hyderabad. The library atmosphere is completely unique — I spent three hours reading without noticing the time."
+        </blockquote>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-mocha-400 flex items-center justify-center text-white font-bold text-sm">A</div>
+          <div>
+            <p class="font-semibold text-espresso-900 text-sm">Aarav Sharma</p>
+            <p class="text-espresso-800/50 text-xs">Hyderabad</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card featured-review-card bg-white rounded-2xl p-8 border border-cream-200 shadow-lg reveal" style="transition-delay: 0.1s;">
+        <div class="flex gap-1 text-gold-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <blockquote class="font-serif text-espresso-900 text-lg leading-relaxed italic mb-6">
+          "Cafe Biblio has completely changed my morning routine. The single-origin beans are outstanding, and the grilled chicken sandwich is addictive!"
+        </blockquote>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gold-500 flex items-center justify-center text-espresso-900 font-bold text-sm">P</div>
+          <div>
+            <p class="font-semibold text-espresso-900 text-sm">Priya Nair</p>
+            <p class="text-espresso-800/60 text-xs">Bangalore</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card bg-white rounded-2xl p-7 border border-cream-200 shadow-sm reveal" style="transition-delay: 0.2s;">
+        <div class="flex gap-1 text-gold-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <blockquote class="font-serif text-espresso-900 text-lg leading-relaxed italic mb-6">
+          "Finally a cafe that truly gets the third-wave coffee movement in India. The ambiance, the quality, the staff — all exceptional. My favourite Mumbai spot."
+        </blockquote>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-mocha-400 flex items-center justify-center text-white font-bold text-sm">R</div>
+          <div>
+            <p class="font-semibold text-espresso-900 text-sm">Rohan Mehta</p>
+            <p class="text-espresso-800/50 text-xs">Mumbai</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="text-gold-500 text-xs uppercase tracking-widest font-medium">FAQ</span>
+      <span class="divider mx-auto mt-3 mb-5"></span>
+      <h2 class="font-serif text-4xl md:text-5xl text-espresso-900">Frequently Asked <em>Questions</em></h2>
+    </div>
+
+    <div class="space-y-3 reveal">
+      <!-- FAQ 1 -->
+      <div class="border border-cream-200 rounded-xl overflow-hidden">
+        <button onclick="toggleAccordion(this)" class="accordion-btn w-full flex items-center justify-between px-6 py-4 text-left text-espresso-900 font-medium hover:bg-cream-50 transition-colors">
+          <span>Do you accept reservations?</span>
+          <svg class="w-5 h-5 text-mocha-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="accordion-content">
+          <p class="px-6 py-4 text-espresso-800/70 leading-relaxed text-sm">Yes! We accept reservations for groups of 4 or more. Contact us via email or phone at least 24 hours in advance. Walk-ins are welcome for individuals and pairs.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="border border-cream-200 rounded-xl overflow-hidden">
+        <button onclick="toggleAccordion(this)" class="accordion-btn w-full flex items-center justify-between px-6 py-4 text-left text-espresso-900 font-medium hover:bg-cream-50 transition-colors">
+          <span>Do you offer Wi-Fi?</span>
+          <svg class="w-5 h-5 text-mocha-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="accordion-content">
+          <p class="px-6 py-4 text-espresso-800/70 leading-relaxed text-sm">Absolutely. All our branches offer complimentary high-speed Wi-Fi for guests. Simply ask the staff for the password upon ordering.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="border border-cream-200 rounded-xl overflow-hidden">
+        <button onclick="toggleAccordion(this)" class="accordion-btn w-full flex items-center justify-between px-6 py-4 text-left text-espresso-900 font-medium hover:bg-cream-50 transition-colors">
+          <span>Can I buy the books in the library?</span>
+          <svg class="w-5 h-5 text-mocha-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="accordion-content">
+          <p class="px-6 py-4 text-espresso-800/70 leading-relaxed text-sm">Most books are part of our lending library for in-cafe reading. Select titles are available for purchase. We also run a Book Exchange Program — bring a book, take a book!</p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="border border-cream-200 rounded-xl overflow-hidden">
+        <button onclick="toggleAccordion(this)" class="accordion-btn w-full flex items-center justify-between px-6 py-4 text-left text-espresso-900 font-medium hover:bg-cream-50 transition-colors">
+          <span>Are there vegetarian and vegan options?</span>
+          <svg class="w-5 h-5 text-mocha-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="accordion-content">
+          <p class="px-6 py-4 text-espresso-800/70 leading-relaxed text-sm">Yes! We offer a dedicated Vegan Wrap, plant-based milk alternatives for all coffee drinks (oat, almond, soy), and all cookies are vegetarian. More vegan options coming soon.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="py-20 bg-espresso-900">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="reveal">
+      <span class="text-gold-400 text-xs uppercase tracking-widest font-medium">Stay Connected</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-white mt-3 mb-4">Get Brewing <em class="text-gold-400">Updates</em></h2>
+      <p class="text-white/60 leading-relaxed mb-8">New blends, seasonal offers, book club events, and more — delivered to your inbox.</p>
+    </div>
+    <div class="reveal">
+      <form id="newsletterForm" class="flex flex-col sm:flex-row gap-3 justify-center">
+        <input type="email" id="newsletterEmail" placeholder="your@email.com"
+          class="flex-1 max-w-sm bg-white/10 border border-white/20 text-white placeholder-white/40 px-5 py-3.5 rounded-full focus:outline-none focus:border-gold-400 focus:ring-2 focus:ring-gold-400/20 transition-all cb-input text-center sm:text-left"
+          required />
+        <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-espresso-900 font-semibold px-7 py-3.5 rounded-full transition-all hover:shadow-lg hover:shadow-gold-500/30 text-sm tracking-wide whitespace-nowrap">
+          Subscribe →
+        </button>
+      </form>
+      <p class="text-white/40 text-xs mt-3">No spam, ever. Unsubscribe anytime.</p>
+      <div id="newsletterToast" role="status" aria-live="polite" class="newsletter-toast mt-4 rounded-3xl border border-white/10 bg-espresso-900/95 text-white/90 shadow-2xl backdrop-blur-xl px-5 py-4 opacity-0 translate-y-2 transition-all duration-300 ease-out pointer-events-none inline-block">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gold-500 text-espresso-900">
+            <i class="fas fa-check"></i>
+          </span>
+          <div class="text-left">
+            <p class="font-semibold text-sm">Subscribed successfully!</p>
+            <p class="text-white/70 text-xs mt-1">You'll receive the latest offers and updates in your inbox.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-espresso-900 border-t border-white/10 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <!-- Brand -->
+      <div class="lg:col-span-1">
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <img src="images/Cafe Icon.jpg" alt="Cafe Biblio" class="w-12 h-12 rounded-full object-cover ring-2 ring-gold-400/30" />
+          <span class="font-serif text-white text-xl">Cafe <strong class="text-gold-400">Biblio</strong></span>
+        </a>
+        <p class="font-serif text-white/40 italic text-sm mb-4">— blend of beans and books</p>
+        <p class="text-white/50 text-sm leading-relaxed mb-6">India's premier specialty coffee experience. Sourced from Indian farms. Brewed with passion.</p>
+        <div class="flex gap-3">
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-gold-500 flex items-center justify-center text-white/70 hover:text-espresso-900 transition-all" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-gold-500 flex items-center justify-center text-white/70 hover:text-espresso-900 transition-all" aria-label="X (Twitter)" title="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-gold-500 flex items-center justify-center text-white/70 hover:text-espresso-900 transition-all" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-gold-500 flex items-center justify-center text-white/70 hover:text-espresso-900 transition-all" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <!-- Navigate -->
+      <div>
+        <h3 class="text-white font-semibold text-sm uppercase tracking-widest mb-5">Navigate</h3>
+        <ul class="space-y-3">
+          <li><a href="#about" class="text-white/50 hover:text-gold-400 text-sm transition-colors">About Us</a></li>
+          <li><a href="#menu" class="text-white/50 hover:text-gold-400 text-sm transition-colors">Our Menu</a></li>
+          <li><a href="cafehours.html" class="text-white/50 hover:text-gold-400 text-sm transition-colors">Cafe Hours</a></li>
+          <li><a href="#testimonials" class="text-white/50 hover:text-gold-400 text-sm transition-colors">Reviews</a></li>
+          <li><a href="contact.html" class="text-white/50 hover:text-gold-400 text-sm transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-white font-semibold text-sm uppercase tracking-widest mb-5">Find Us</h3>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3 text-sm text-white/80">
+            <span class="text-gold-400 mt-0.5"><i class="fas fa-map-marker-alt"></i></span>
+            <span class="text-white/80">Road No.9-112, Greenfields,<br>Kukatpally, Hyderabad – 500055</span>
+          </li>
+          <li class="flex items-center gap-3 text-sm text-white/80">
+            <span class="text-gold-400"><i class="fas fa-envelope"></i></span>
+            <a href="mailto:cafebiblio195@gmail.com" class="text-white/80 hover:text-gold-400 transition-colors">cafebiblio195@gmail.com</a>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-white/80">
+            <span class="text-gold-400 mt-0.5"><i class="fas fa-clock"></i></span>
+            <span class="text-white/80">Mon–Sat: 7AM–10PM</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cities -->
+      <div>
+        <h3 class="text-white font-semibold text-sm uppercase tracking-widest mb-5">Our Cities</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs bg-white/10 text-white/60 px-3 py-1.5 rounded-full">Hyderabad</span>
+          <span class="text-xs bg-white/10 text-white/60 px-3 py-1.5 rounded-full">Mumbai</span>
+          <span class="text-xs bg-white/10 text-white/60 px-3 py-1.5 rounded-full">Bangalore</span>
+          <span class="text-xs bg-white/10 text-white/60 px-3 py-1.5 rounded-full">Delhi</span>
+          <span class="text-xs bg-white/10 text-white/60 px-3 py-1.5 rounded-full">Chennai</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-white/50 text-xs">
+      <p class="text-white/60">© <span id="footerYear"></span> Cafe Biblio. All rights reserved. Made with ❤️ in India.</p>
+      <div class="flex gap-5">
+        <a href="#" class="text-white/70 hover:text-gold-400 transition-colors">Privacy Policy</a>
+        <a href="#" class="text-white/70 hover:text-gold-400 transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button id="scrollTop" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- Site JS -->
+<script src="js/main.js"></script>
+<script src="js/index-page.js"></script>
+
+</body>
+</html>
