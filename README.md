@@ -42,8 +42,6 @@ Cafe Biblio is a premium full-stack café website inspired by modern specialty c
 
 # 📂 Project Structure
 
-# 📂 Project Structure
-
 ```text
 Cafe_Biblio/
 
@@ -66,6 +64,14 @@ Cafe_Biblio/
 │       ├── Burger.jpg
 │       ├── Cookieschoco.jpg
 │       └── ...
+│   └── screenshots/
+│       ├── Cafe_Biblio_Home.png
+│       ├── Cafe_Biblio_About.png
+│       ├── Cafe_Biblio_Menu.png
+│       ├── Cafe_Biblio_Food.png
+│       ├── Cafe_Biblio_Snacks.png
+│       ├── Cafe_Biblio_Hours.png
+│       └── Cafe_Biblio_Contact.png
 │
 ├── server.js
 ├── package.json
@@ -99,3 +105,35 @@ Cafe_Biblio/
 - Input Validation
 - Environment Variables
 - CORS Protection
+
+---
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+
+![Home Page](public/screenshots/Cafe_Biblio_Home.png)
+
+---
+
+### ☕ About Section
+
+![About](public/screenshots/Cafe_Biblio_About.png)
+
+---
+
+### 📖 Coffee Menu
+
+![Coffee Menu](public/screenshots/Cafe_Biblio_Menu.png)
+
+---
+
+### 🕒 Cafe Hours
+
+![Cafe Hours](public/screenshots/Cafe_Biblio_Hours.png)
+
+---
+
+### 📞 Contact Page
+
+![Contact Page](public/screenshots/Cafe_Biblio_Contact.png)
