@@ -42,34 +42,39 @@ Cafe Biblio is a premium full-stack café website inspired by modern specialty c
 
 # 📂 Project Structure
 
-```
-Cafe-Biblio/
-│
-├── css/
-│   ├── global.css
-│   ├── home.css
-│   ├── about.css
-│   ├── menu.css
-│   ├── hours.css
-│   ├── contact.css
-│   └── responsive.css
-│
-├── js/
-│   ├── common.js
-│   ├── home.js
-│   ├── about.js
-│   ├── menu.js
-│   ├── hours.js
-│   └── contact.js
-│
-├── images/
-├── assets/
+# 📂 Project Structure
+
+```text
+Cafe_Biblio/
+
 ├── public/
+│   ├── index.html
+│   ├── cafehours.html
+│   ├── contact.html
+│   │
+│   ├── css/
+│   │
+│   ├── js/
+│   │   ├── contact.js
+│   │   └── hours.js
+│   │
+│   └── images/
+│       ├── Cafe.jpg
+│       ├── Coffee.jpg
+│       ├── Cappuccino.jpg
+│       ├── Sandwich.jpg
+│       ├── Burger.jpg
+│       ├── Cookieschoco.jpg
+│       └── ...
+│
 ├── server.js
 ├── package.json
+├── package-lock.json
+├── check_pages.js
+├── .env.example
+├── .gitignore
 └── README.md
 ```
-
 ---
 
 # 🎨 Design Highlights
